@@ -1,0 +1,14 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: "Segoe UI", Arial, sans-serif; background: #eaf4ff; color: #12335c; text-align: center; }
+nav { background: #1565c0; padding: 16px; display: flex; justify-content: center; gap: 28px; }
+nav a { color: white; text-decoration: none; font-weight: 600; }
+main { max-width: 420px; margin: auto; padding: 16px; }
+form { display: flex; gap: 8px; }
+input { flex: 1; min-width: 0; padding: 12px; border: 1px solid #90b8e8; border-radius: 10px; font-size: 16px; }
+button { padding: 12px 18px; border: 0; border-radius: 10px; background: #1565c0; color: white; font-size: 16px; cursor: pointer; }
+.card { background: white; border-radius: 18px; padding: 24px; margin-top: 20px; box-shadow: 0 8px 24px rgba(21, 101, 192, 0.2); }
+.card img { background: #cfe5ff; border-radius: 50%; }
+.temperature { font-size: 56px; font-weight: bold; margin: 8px 0; }
+.condition { text-transform: capitalize; }
+.details { display: flex; justify-content: space-around; border-top: 1px solid #dcebfb; }
+.error { color: #b3261e; }
